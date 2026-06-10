@@ -7,7 +7,7 @@ export default function Footer() {
         <div>
           <div className="font-mono text-sm tracking-[0.28em] text-white/90 uppercase">Descent</div>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-white/50">
-            A scroll-driven dive built with GSAP ScrollTrigger, Lenis, and Geist.
+            A scroll-driven dive built with GSAP ScrollTrigger.
           </p>
         </div>
         <button
